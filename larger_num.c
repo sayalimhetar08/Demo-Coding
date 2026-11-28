@@ -5,10 +5,9 @@ int main()
     printf("Enter the three Number: ");
     scanf("%d %d %d", &a, &b, &c);
     
-    if(a<b);
-    else if(b>c);
+    if(a<b && b>c);
     printf("B is Largest.\n");
-    else if(a>c);
+    else if(a>c && a>b);
     printf("A is Largest.\n");
     else
     printf("C is largest.\n");
